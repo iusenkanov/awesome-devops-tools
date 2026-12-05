@@ -24,6 +24,7 @@ A curated list of essential DevOps tools and platforms grouped by category. Whet
 - [Grafana](https://grafana.com/) – Analytics and monitoring dashboard.
 - [Loki](https://grafana.com/oss/loki/) – Log aggregation system for cloud native environments.
 - [Alertmanager](https://prometheus.io/docs/alerting/latest/alertmanager/) – Handles alerts from Prometheus.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) – Self-hosted website uptime and response-time history with TLS certificate and domain expiry checks.
 
 ---
 
